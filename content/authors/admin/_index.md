@@ -28,9 +28,9 @@ role: Assistant Professor
 # Organizations/Affiliations to display in Biography blox
 organizations:
   - name: Université Gustave Eiffel
-    url: 'https://www.univ-gustave-eiffel.fr/en/'
+    url: 'https://pagespro.univ-gustave-eiffel.fr/bahman-madadi'
   - name: ENTPE
-    url: 'https://www.entpe.fr/en'
+    url: 'https://www.entpe.fr/bahman-madadi'
 
 # Social network links
 profiles:
